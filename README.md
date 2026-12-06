@@ -1,8 +1,5 @@
 # GTM engineering: AI agents and automation for growth teams
 
-Systems I built at a two-sided mental-health marketplace. Three ran inside company systems, so their pages explain
-the system instead of shipping code. The GTM content engine's code is public, with the company anonymized.
-
 | Write-up | What it does | Result |
 |---|---|---|
 | [GTM Brain](https://github.com/amanmishra2/gtm-brain) | One reviewed source of personas, claims, proof points and messaging for Marketing, Sales and CX | Asset creation time down 30% |
