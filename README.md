@@ -2,7 +2,7 @@
 
 I build AI-native go-to-market systems—spanning acquisition automation, Clay enrichment waterfalls, HubSpot scoring and routing, governed lifecycle content pipelines, and HIPAA-safe GTM knowledge operations—for **GTM Engineering, Growth/Lifecycle, Revenue Operations, and Analytics** teams.
 
-**[Interactive Portfolio & Live Simulators (`docs/index.html`)](docs/index.html)** — zero-backend static site ready for GitHub Pages (`docs/`).
+**[Live Interactive Portfolio & Simulators →](https://amanmishra2.vercel.app)** *(zero-backend static site in [`docs/`](docs/index.html))*
 
 ---
 
@@ -52,7 +52,7 @@ flowchart LR
 | Stack Layer | Repository | Architecture & Key Modules | Demo / Walkthrough | Verified Outcome |
 |---|---|---|---|---|
 | **1. Acquisition & Optimization** | [Affiliate Profile Agent](https://github.com/amanmishra2/affiliate-profile-agent) | Weekly loop, SQLite `schema.sql`, `design.py` paired clusters, `policy.py` safety gate | `python -m profile_agent demo` · 47 offline tests · `examples/sample_weekly_report.md` | **$200K+ ARR**, 500+ MOFU inquiries, 150+ qualified opps, 20+ hrs/wk saved |
-| **2. Scoring, Enrichment & Routing** | [Lead Scoring & Routing](https://github.com/amanmishra2/lead-scoring-and-routing) | `hubspot/routing_rules_matrix.md`, `workflows/src/lead_logic.js`, `scoring/model_card.md`, `clay_enrichment_schema.json` | `pytest -q` (72 tests on exact n8n JS) · [Interactive Routing Simulator](docs/index.html) | **-15 working hrs** lead response, **+34%** MQL throughput, 30m/60m Slack SLA |
+| **2. Scoring, Enrichment & Routing** | [Lead Scoring & Routing](https://github.com/amanmishra2/lead-scoring-and-routing) | `hubspot/routing_rules_matrix.md`, `workflows/src/lead_logic.js`, `scoring/model_card.md`, `clay_enrichment_schema.json` | `pytest -q` (72 tests on exact n8n JS) · [Live Routing Simulator](https://amanmishra2.vercel.app) | **-15 working hrs** lead response, **+34%** MQL throughput, 30m/60m Slack SLA |
 | **3. Lifecycle & Content Engine** | [GTM Content Engine](https://github.com/amanmishra2/gtm-content-engine) | `ARCHITECTURE.md`, `docs/CASE_STUDY.md`, `docs/HUBSPOT_HANDOFF.md`, GEPA `qa_first_metrics_sort_key` | `make demo` · `examples/` real GEPA runs · `outputs/newsletters/2026-05-patient/` | **-96%** research-to-publish, **50+** newsletter issues, **25K** members (15% open, 55% CTOR), **$700/mo** saved |
 | **4. GTM Intelligence & Knowledge Ops** | [GTM Brain](https://github.com/amanmishra2/gtm-brain) | `docs/01-architecture.md`, `docs/02-b2b2c-patient-data-and-hipaa.md`, `docs/06-approval-gates-and-safety.md`, `context/` | `python3 -m demo.run_demo` · `unittest` CI suite · `examples/` Slack/HubSpot payloads | **-30%** asset creation time (production); **$0** incremental SaaS (v2 GCP blueprint) |
 
